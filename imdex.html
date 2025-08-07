@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>🎲 Кидання Кубиків</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="table">
+    <h1>🎲 Кидання Кубиків</h1>
+
+    <div class="dice-area">
+      <img id="dice1" class="dice" src="images/dice1.png" alt="Кубик 1">
+      <img id="dice2" class="dice" src="images/dice1.png" alt="Кубик 2">
+    </div>
+
+    <button onclick="rollDice()">Кинути кубики</button>
+
+    <div class="stats">
+      <p>Сума: <span id="sum">0</span></p>
+      <p>Кількість кидків: <span id="rolls">0</span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
